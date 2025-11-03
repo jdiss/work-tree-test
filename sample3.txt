@@ -1,0 +1,3 @@
+Sample file 3
+This is a placeholder file for git worktree testing.
+
